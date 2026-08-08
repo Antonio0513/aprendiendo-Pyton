@@ -1,0 +1,35 @@
+contador = 1
+def pedir_numero():
+    correcto = False
+    while not correcto:
+        try:
+            numero = int(input("Dime un número: "))
+            correcto = True
+            return numero
+        except:
+            print("El dato introducido no es un número")
+numeros = []
+while contador <= 5:
+    numero = pedir_numero()
+    numeros.append(numero)
+    contador = contador +1
+contador = 0 
+suma = 0
+mayor = numeros[0]
+menor = numeros[0]
+pares = []
+while contador < len(numeros):
+    suma = suma + (numeros[contador])
+    if mayor < numeros[contador]:
+        mayor = numeros[contador]
+    if menor > (numeros[contador]):
+        menor = numeros[contador]
+    if numeros[contador] % 2 == 0:
+        pares.append(numeros[contador])
+    contador = contador + 1
+media = suma / len(numeros)
+print("Número mayor: " , mayor)
+print("Número menor: " , menor)
+print("suma:" , suma)
+print("media: " , media)
+print("Números pares:" , pares)

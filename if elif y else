@@ -1,0 +1,14 @@
+correcto = False
+while correcto == False:
+   try:
+    edad = int(input("¿Cuál es tu edad? "))
+    correcto = True
+   except:
+      print("El dato introducido no es número")
+if edad <18:
+  print("Eres menor de edad")
+elif edad <=65:
+  print("adulto")
+else:
+  print("Eres mayor de 65 años")
+  

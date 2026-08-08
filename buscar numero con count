@@ -1,0 +1,19 @@
+contador = 1
+def pedir_numero(mensaje):
+    correcto = False
+    while not correcto:
+        try:
+            numero = int(input(mensaje))
+            return numero
+        except:
+            print("El dato introducido no es un número")
+numeros = []
+while contador <=5:
+    numero = pedir_numero("Dime un número: ")
+    numeros.append(numero)
+    contador = contador + 1
+buscar =pedir_numero("Qué número quieres buscar?: ")
+contador_buscar = numeros.count(buscar)
+print("numeros: " , numeros)
+print("El número" , buscar , "aparece " , contador_buscar , "veces")
+

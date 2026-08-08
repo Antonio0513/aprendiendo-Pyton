@@ -1,0 +1,45 @@
+def pedir_numero(mensaje):
+    correcto = False
+    while not correcto: 
+        try:
+            numero = int(input(mensaje))
+            return numero
+        except:
+            print("El dato introducido no es un número")
+def pedir_opcion():
+    correcto = False
+    while not correcto:
+        try:
+            opcion = int(input("Elige una opción: "))
+            if opcion in (1, 2, 3):
+                return opcion
+            else:
+                print("Opción incorrecta")
+        except:
+            print("el dato introducido no es un número")
+def calcular(opcion, numero_1, numero_2): 
+    if opcion == 1:
+        resultado = numero_1 + numero_2
+        return resultado
+    elif opcion == 2:
+        resultado = numero_1 - numero_2
+        return resultado
+    else:
+        return None             
+while True:
+    print("1. Sumar")
+    print("2. Restar")
+    print("3. Salir")
+    opcion = pedir_opcion()
+    if opcion == 3:
+        break
+    numero_1 = pedir_numero("Dime el primer número: ")
+    numero_2 = pedir_numero("Dime el segundo número: ")
+    resultado = calcular(opcion, numero_1, numero_2)
+    print("Resultado: " , resultado )
+
+   
+    
+    
+
+    

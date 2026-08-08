@@ -1,0 +1,8 @@
+correcto = False
+while correcto == False:
+   try:
+    numero = int(input("Dime el primer número "))
+    correcto = True
+   except:
+      print("El dato introducido no es número")
+print("Has elegido el número:" , numero)

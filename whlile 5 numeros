@@ -1,0 +1,21 @@
+contador  = 1
+suma = 0
+positivo = 0
+negativo = 0
+cero = 0
+while contador <= 5:
+    numero = int(input("Dime número "))
+    contador = contador + 1
+    if numero > 0:
+        positivo = positivo +1
+    elif numero < 0:
+        negativo = negativo + 1
+    else:
+        cero + 1
+    suma = suma + numero
+print("Números positivos: " , positivo)
+print("números negativos: " , negativo)
+print("números igual a cero: " , cero)    
+print("suma: " , suma)
+    
+    

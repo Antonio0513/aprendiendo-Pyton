@@ -1,0 +1,36 @@
+while True:
+    correcto = False
+    while not correcto:
+            try:
+                edad = int(input("¿Cuál es tu edad? "))
+                if edad <= 0:
+                    print("La edad no puede ser cero o menor")
+                else:
+                    correcto = True
+            except:
+                print("El dato introducido no es un número")
+    if edad >= 18 and edad <= 65:
+        autorizacion = input("¿Tienes autorización? s/n")
+        if autorizacion == "s":
+              print("Puedes pasar")
+        else:
+              print("No puedes pasar")     
+    else:
+         print("tu edad no está comprendida entre 18 y 65") 
+    
+
+           
+    
+        
+               
+    
+
+        
+
+        
+        
+                   
+
+
+
+

@@ -1,0 +1,34 @@
+frase = input("Dime una frase: ")
+contador_vocales = 0
+contador_espacios = 0
+contador_mayusculas = 0
+contador_letras = 0
+contador_palabra = 0
+vocales = []
+mayusculas = []
+letras = []
+for letra in frase:
+    if letra.isalpha():
+        letras.append(letra)
+        contador_letras = contador_letras + 1
+    if letra in ("aeiouAEIOU"):
+        vocales.append(letra)
+        contador_vocales = contador_vocales + 1
+    if letra in (" "):
+        contador_espacios = contador_espacios + 1
+    if  letra.isupper():
+        mayusculas.append(letra)
+        contador_mayusculas = contador_mayusculas + 1
+contador_palabra = frase.count("palabra")
+print("Letras: " , len(letras))
+print("Vocales: " ,vocales)
+print("Mayusculas: " , mayusculas)
+print("Cantidad de Vocales: " , contador_vocales)
+print("Espacios: " , contador_espacios)
+print("Mayúsculas: "  , contador_mayusculas)
+print("Veces que aparece la palabra palabra: " , contador_palabra)
+
+
+        
+
+

@@ -1,0 +1,17 @@
+numero1 = int(input("Dime el primer número "))
+numero2 = int(input("Dime el segundo número "))
+while numero2 == 0:
+    print("Número incorrecto")
+    numero2 = int(input("Dime el sgundo número "))
+suma = numero1 + numero2
+resta = numero1 - numero2
+multiplicacion = numero1 * numero2
+division = numero1 / numero2
+division2 = numero1 // numero2
+division3 = numero1 % numero2
+print("Suma:" , suma)
+print("Resta:" , resta)
+print("Multiplicación:" , multiplicacion)
+print("Diisión:" , division)
+print("División entera:" , division2)
+print("Resto de la división:" , division3)

@@ -1,0 +1,15 @@
+def pedir_numero():
+    correcto = False
+    while not correcto:
+        try:
+            numero = int(input("Dime un número: "))
+            correcto = True
+            return numero
+        except:
+            print("El dato introducido no es un número")
+numero_1 = pedir_numero()
+numero_2 = pedir_numero()
+resultado = numero_1 + numero_2
+print("Resultado: " , resultado)
+
+

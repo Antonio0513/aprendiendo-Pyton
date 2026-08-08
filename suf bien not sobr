@@ -1,0 +1,25 @@
+continuar = "s"
+while continuar == "s":
+    correcto = False
+    while not correcto:
+        try:
+            nota = float(input("Introduce tu nota "))
+            if nota >= 0 and nota <= 10:
+                correcto = True
+            else:
+                print("La nota debe de ser entre 0 y 10")
+        except:
+            print("el dato introducido no es un número")
+    if nota < 5:
+        print("Supenso")
+    elif nota <7:
+        print("Aprobado")
+    elif nota < 9:
+        print("Notable")
+    else:
+        print("Sobresaliente")
+    continuar = input("¿Desea continuar? s/n ")
+
+    
+
+

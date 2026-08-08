@@ -1,0 +1,61 @@
+def pedir_numero(mensaje):
+    correcto = False
+    while not correcto:
+        try:
+            numero = int(input(mensaje))
+            correcto = True
+            return numero
+        except:
+            print("El dato introducido no es un núemro")
+def pedir_opcion():
+    correcto =False
+    while not correcto:
+        try:
+            opcion = int(input("Elige una opción: "))
+            if opcion in(1, 2, 3):
+                return opcion
+            else:
+                print("Opción incorrecta")
+        except:
+            print("El dato introducido no es un número")
+def calcular(opcion, numero_1, numero_2):
+    if opcion == 1:
+        resultado = numero_1 * numero_2
+        return resultado
+    elif opcion == 2:
+        resultado = numero_1 / numero_2
+        return resultado
+    else:
+        return None
+while True:
+    print("1. Multiplicación")
+    print("2. División")
+    print("3. Salir")
+    opcion = pedir_opcion()
+    if opcion == 3:
+        break
+    numero_1 = pedir_numero("Dime el primer número: ")
+    if opcion == 1:
+        numero_2 = pedir_numero("Dime el segundo número: ")
+    elif opcion == 2:
+        numero_2 = pedir_numero("Dime el segundo número: ")
+        while numero_2 == 0:
+            print("No se puede dividir por cero")
+            numero_2 = pedir_numero("Dime otro número: ")
+    resultado = calcular(opcion, numero_1, numero_2)  
+
+    print("Resultado: " , resultado)
+
+
+            
+            
+
+    
+
+        
+
+    
+ 
+
+
+        

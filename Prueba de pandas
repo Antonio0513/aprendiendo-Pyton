@@ -1,0 +1,5 @@
+import pandas as pd
+
+datos = pd.read_excel("oposición.xlsx")
+
+print(datos.columns)

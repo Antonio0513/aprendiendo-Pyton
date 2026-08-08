@@ -1,0 +1,12 @@
+edad = int(input("¿Cuál es tu edad? "))
+administrador = input("¿Eres administrador? ")
+autorizacion = input("¿Tienes autorización? s/n ")
+bloqueado = input("¿Estás bloqueado? s/n")
+edad_valida = edad >= 18 and edad <= 65
+es_administrador_valida = administrador == "s"
+tiene_autorizacion_valida = autorizacion == "s"
+esta_bloqueado_valida = bloqueado == "n"
+if(((edad_valida and tiene_autorizacion_valida) or (es_administrador_valida)) and (esta_bloqueado_valida)):
+    print("Puedes pasar")
+else:
+    print("No puedes pasar")

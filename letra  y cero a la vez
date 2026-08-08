@@ -1,0 +1,32 @@
+continuar = "s"
+while continuar == "s":
+    correcto = False
+    while correcto == False:
+        try:
+            numero1 = int(input("Dime el primer numero: "))
+            correcto = True
+        except:
+            print("El dato introducido no es un número")
+    correcto = False
+    while correcto == False:
+        try:
+            numero2 = int(input("Dime el segundo número: "))
+            if numero2 == 0:
+                print("El número no puede ser cero")
+            else:
+                correcto = True
+        except:
+            print("El dato introducido no es un número")
+    suma = numero1 + numero2
+    resta = numero1 - numero2
+    multiplicacion = numero1 *numero2
+    division1 = numero1 / numero2
+    division2 = numero1 // numero2
+    division3 = numero1 % numero2
+    print("Suma:" , suma)
+    print("Resta:" , resta)
+    print("Multiplicación:" , multiplicacion)
+    print("División:" , division1)
+    print("División entera:" , division2)
+    print("Resto:" , division3)
+    continuar = input("quieres continuar ")

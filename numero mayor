@@ -1,0 +1,12 @@
+numero = int(input("Dime número: "))
+contador = 2
+menor = numero
+while contador <=5:
+    numero = int(input("Dime número: "))
+    contador = contador + 1
+    if numero < menor:
+        menor = numero   
+print("Número menor: " , menor)
+    
+    
+        

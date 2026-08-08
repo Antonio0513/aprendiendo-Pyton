@@ -1,0 +1,15 @@
+correcto = False
+
+while not correcto:
+    try:
+        edad = int(input("Dime tu edad: "))
+
+        if edad >= 18 and edad <= 65:
+            correcto = True
+        else:
+            print("La edad debe estar entre 18 y 65")
+
+    except:
+        print("Debes introducir un número")
+
+print("Edad correcta")
